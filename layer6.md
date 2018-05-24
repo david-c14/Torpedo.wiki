@@ -4,6 +4,6 @@ Each distinct Torpedo protocol is identified by a 4-character appId. The appId i
 
 The following protocols are currently defined
 
-[TEXT](protoTEXT) an unaddressed raw unicode text string
-[MESG](protoMESG) an addressed unicode text string
-[PTCH](protoPTCH) an addressed json object usually used to represent module settings
+### [TEXT](protoTEXT) an unaddressed raw unicode text string
+### [MESG](protoMESG) an addressed unicode text string
+### [PTCH](protoPTCH) an addressed json object usually used to represent module settings
