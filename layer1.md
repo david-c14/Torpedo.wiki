@@ -1,4 +1,4 @@
-#Layer 1
+# Physical (Layer 1)
 
 The physical network is actually a software simulation provided by the VCVRack application itself
 
