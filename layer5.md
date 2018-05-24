@@ -16,6 +16,7 @@ Each 16-bit value is built as follows:
 
 A message has 3-parts a header, body and trailer
 The message part bits are encoded as follows
+
 |bit 13|bit 12|Message part|
 |------|------|------------|
 |0|0|No message is being sent|
