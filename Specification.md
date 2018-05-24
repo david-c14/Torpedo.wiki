@@ -3,8 +3,8 @@
 |OSI Layer               |Provided By        |
 |:----------------------:|:-----------------:|
 |[1 Physical](layer1)    |VCVRack Application|
-|[2 Data Link](layer2)   |Torpedo Port       |
-|[3 Network](layer3)     |Torpedo Port       |
+|[2 Data Link](layer2)   |VCVRack Application|
+|[3 Network](layer3)     |VCVRack Application|
 |[4 Transport](layer4)   |Torpedo Port       |
 |[5 Session](layer5)     |Torpedo Port       |
 |[6 Presentation](layer6)|Torpedo Protocol   |
