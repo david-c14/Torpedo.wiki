@@ -55,9 +55,48 @@ Where the modulo reduced value is 3, multiply the payload by 16777216 and add to
 
 If the checksum overflows, any more significant bits above the 32-bit checksum value should be ignored. 
 
-## Out-Of-Band signalling (OOB)
+## Out-Of-Sequence signalling
 
-The Trailer contains only 4 packets. As a result there are 12 values for the counter which cannot occur in a valid Trailer. These are reserved for OOB messaging. 
+The Trailer contains only 4 packets. As a result there are 12 values for the counter which cannot occur in a valid Trailer. These are reserved for OOS messaging. 
 
 A packet with the binary value msb-0011-1111-0000-0000-lsb is used to signal an abort. On receiving this packet a Torpedo port should silently drop any partially received message and prepare to start receiving the next message.
+
+## Example Message
+
+This is an example of the TEXT protocol sending the message 'Hello World!'. All the numbers in the example are hexadecimal
+
+|Digital Packet|Checksum|Meaning|
+|:-----------:|:------:|-----|
+|1054|00000054|appId T|
+|1145|00004554|E|
+|1258|00584554|X|
+|1354|54584554|T|
+|1400|54584554|Length 12|
+|1500|54584554||
+|1600|54584554||
+|170c|60584554||
+|1800|60584554|Reserved/unused|
+|1900|60584554||
+|1a00|60584554||
+|1b00|60584554||
+|1c00|60584554||
+|1d00|60584554||
+|1e00|60584554||
+|1f00|60584554||
+|2048|6058459c|H|
+|2165|6058aa9c|e|
+|226c|60c4aa9c|l|
+|236c|ccc4aa9c|l|
+|246f|ccc4ab0b|o|
+|2520|ccc4cb0b| |
+|2657|cd1bcb0b|W|
+|276f|3c1bcb0b|o|
+|2874|3c1bcb7f|r|
+|296c|321c377f|l|
+|2a64|3280377f|d|
+|2b21|5380377f|!|
+|3053||Checksum|
+|3180||
+|3237||
+|337f||
 
