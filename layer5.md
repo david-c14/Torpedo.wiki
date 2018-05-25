@@ -71,7 +71,7 @@ This is an example of the TEXT protocol sending the message 'Hello World!'. All 
 |1145|00004554|E|
 |1258|00584554|X|
 |1354|54584554|T|
-|1400|54584554|Length 12|
+|1400|54584554|Length (decimal 12)|
 |1500|54584554||
 |1600|54584554||
 |170c|60584554||
