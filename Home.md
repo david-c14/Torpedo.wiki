@@ -2,7 +2,7 @@
 
 ## What is Torpedo?
 
-Torpedo is a modem library designed from the ground up for vcvrack. It provides a simple mechanism for sending messages from socket to socket over vcvrack patch leads.
+Torpedo is a modem library designed from the ground up for VCV Rack. It provides a simple mechanism for sending messages from socket to socket over VCV Rack patch leads.
 
 Torpedo is also an open-ended suite of message protocols suited to different messaging requirements. Sending text, settings anything is possible.
 
