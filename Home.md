@@ -1,5 +1,7 @@
 # Welcome to the Torpedo wiki!
 
+### **This project is currently targeted at VCV Rack v0.6.x. The entire project needs to be updated to target VCV Rack v1.1.x**
+
 ## What is Torpedo?
 
 Torpedo is a modem library designed from the ground up for VCV Rack. It provides a simple mechanism for sending messages from socket to socket over VCV Rack patch leads.
